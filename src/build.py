@@ -215,6 +215,7 @@ def page(path, title, desc, body, active="", schemas=(), og_image=None, noindex=
 <link rel="canonical" href="{canonical}">
 <meta name="robots" content="{robots}">
 <meta name="theme-color" content="#14181a">
+<meta name="msvalidate.01" content="2725906AF4D955A384011A9A158DD5C8">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{e(SITE['name'])}">
 <meta property="og:title" content="{e(title)}">
