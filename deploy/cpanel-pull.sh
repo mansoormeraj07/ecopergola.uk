@@ -11,6 +11,8 @@ BEFORE=$(git rev-parse HEAD)
 git fetch -q origin main && git reset -q --hard origin/main
 AFTER=$(git rev-parse HEAD)
 if [ "$BEFORE" != "$AFTER" ] || [ ! -f "$WEBROOT/index.html" ] || [ "$1" = "--force" ]; then
+  PY=$(command -v python3 || true); [ -n "$PY" ] && $PY -c "import sys; sys.exit(sys.version_info < (3,8))" && $PY src/build.py >/dev/null 2>&1
   /bin/cp -R public/. "$WEBROOT/"
+  git checkout -q -- . 2>/dev/null
   echo "$(date -u '+%F %T') deployed $AFTER" >> "$LOG"
 fi

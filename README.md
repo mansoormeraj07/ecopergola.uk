@@ -8,6 +8,7 @@ Static, SEO-focused website for Eco Pergola (aluminium pergolas, glass and facad
 - Guides with a future `date:` stay hidden until that day.
 
 ## SEO schedule
+- cPanel cron `deploy/seo-daily.sh` runs daily 08:30 Dubai: pulls, rebuilds (publishes due guides, updates sitemap), deploys, pings IndexNow. This works even without GitHub Actions.
 - GitHub Action `.github/workflows/seo-schedule.yml` runs daily at 08:15 Dubai time: rebuilds, publishes any guide whose date has arrived, updates `sitemap.xml` lastmod for changed pages, commits to `main`, and pings IndexNow (Bing etc.).
 - Google reads `sitemap.xml` (submitted once in Search Console).
 - To add a new article: copy a file in `src/guides/`, change the front matter (title, desc, date, image, service), write the text, push.
