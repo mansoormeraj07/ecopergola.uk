@@ -139,6 +139,7 @@ def footer_html():
     <div class="foot-bottom">
       <p>© {TODAY.year} {e(SITE['legal_name'])}. All rights reserved.</p>
       <p><a href="/privacy/">Privacy</a> · <a href="/sitemap.xml">Sitemap</a> · Also at <a href="https://ecopergola.ae" rel="noopener">ecopergola.ae</a> and <a href="https://www.ecosmartline.com" rel="noopener">ecosmartline.com</a></p>
+      <p>Developed by <a href="https://heptix.ae/" rel="noopener">Heptix Technologies</a> · <a href="tel:+971589021050">+971 58 902 1050</a></p>
     </div>
   </div>
 </footer>
