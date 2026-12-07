@@ -26,7 +26,7 @@ from data import SITE, SERVICES, GENERAL_FAQS, PROJECTS, TRACK_RECORD, CLIENTS, 
 
 TODAY = dt.date.fromisoformat(os.environ.get("BUILD_DATE", dt.date.today().isoformat()))
 D = SITE["domain"]
-ASSET_V = "3"
+ASSET_V = "4"
 PAGES = []  # (path, html, priority, changefreq)
 e = html.escape
 WA = f"https://wa.me/{SITE['whatsapp']}?text=" + "Hello%20Eco%20Pergola%2C%20I%27d%20like%20a%20quote%20for%20"

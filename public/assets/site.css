@@ -411,3 +411,4 @@ img{background:#ddd6c9}
   .hero-foot{padding-bottom:96px}
   .stat b{font-size:34px}
 }
+.hero-shade{background:linear-gradient(90deg,rgba(10,13,14,.62) 0%,rgba(10,13,14,.25) 55%,rgba(10,13,14,0) 80%),linear-gradient(180deg,rgba(10,13,14,.5) 0%,rgba(10,13,14,.1) 35%,rgba(10,13,14,.35) 60%,rgba(10,13,14,.9) 100%)}
