@@ -11,7 +11,7 @@ LOG="$HOME/logs/ecopergola-seo.log"
 mkdir -p "$(dirname "$LOG")"
 cd "$REPO" || exit 1
 git fetch -q origin main && git reset -q --hard origin/main
-PY=$(command -v python3.12 || command -v python3.11 || command -v python3.9 || command -v python3.8 || command -v python3)
+PY=$(ls /opt/alt/python311/bin/python3 /opt/alt/python310/bin/python3 /opt/alt/python39/bin/python3 2>/dev/null | head -1); [ -z "$PY" ] && PY=$(command -v python3)
 if [ -n "$PY" ] && $PY -c 'import sys; sys.exit(0 if sys.version_info >= (3,8) else 1)'; then
   OUT=$($PY src/build.py 2>&1); echo "$(date -u '+%F %T') build: $OUT" >> "$LOG"
 else
