@@ -1,0 +1,6 @@
+---
+# cPanel "Git Version Control" deployment: copies the built site into public_html.
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp -R public/. $DEPLOYPATH

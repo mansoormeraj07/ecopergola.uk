@@ -1,0 +1,42 @@
+name: SEO schedule (build, publish scheduled guides, ping search engines)
+
+on:
+  push:
+    branches: [main]
+    paths: ["src/**"]
+  schedule:
+    - cron: "15 4 * * *"   # every day 04:15 UTC (08:15 Dubai)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Build site
+        run: python3 src/build.py
+      - name: Commit if anything changed
+        id: commit
+        run: |
+          git config user.name "eco-pergola-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A public src/lastmod.json
+          if git diff --cached --quiet; then echo "changed=false" >> $GITHUB_OUTPUT; exit 0; fi
+          CHANGED=$(git diff --cached --name-only -- public | grep -E 'index.html$' | sed -E 's#^public##; s#index.html$##' | sed 's#^#https://ecopergola.uk#' | head -100 | paste -sd, -)
+          echo "urls=$CHANGED" >> $GITHUB_OUTPUT
+          git commit -m "Scheduled build $(date -u +%F)"
+          git push
+          echo "changed=true" >> $GITHUB_OUTPUT
+      - name: Ping IndexNow (Bing, Yandex, Seznam, Naver)
+        if: steps.commit.outputs.changed == 'true' && steps.commit.outputs.urls != ''
+        run: |
+          sleep 600   # give the cPanel cron time to pull the new files
+          KEY=$(cat src/indexnow_key.txt)
+          URLS=$(echo "${{ steps.commit.outputs.urls }}" | python3 -c "import sys,json;print(json.dumps([u for u in sys.stdin.read().strip().split(',') if u]))")
+          curl -s -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' \
+            -d "{\"host\":\"ecopergola.uk\",\"key\":\"$KEY\",\"keyLocation\":\"https://ecopergola.uk/$KEY.txt\",\"urlList\":$URLS}" -w "IndexNow HTTP %{http_code}\n"
