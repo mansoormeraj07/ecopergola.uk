@@ -712,7 +712,7 @@ def build_guides(guides):
 
 
 def build_misc():
-    page("/privacy/", "Privacy Policy | Eco Pergola", "How Eco Pergola collects, uses and protects the information you send through this website, including quote requests and WhatsApp messages.", f"""
+    page("/privacy/", "Privacy Policy | Eco Pergola Dubai", "How Eco Pergola collects, uses and protects the information you send through this website, including quote requests and WhatsApp messages.", f"""
 <section class="page-hero"><div class="wrap narrow">{crumbs_html([('Home','/'),('Privacy','/privacy/')])}<h1 class="h1">Privacy policy</h1></div></section>
 <section class="section pt0"><div class="wrap narrow prose">
 <p>This website is operated by {e(SITE['legal_name'])}, {e(SITE['street'])}, Dubai, UAE.</p>
