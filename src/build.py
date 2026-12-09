@@ -491,7 +491,7 @@ def build_home(guides):
     website = {"@context": "https://schema.org", "@type": "WebSite", "@id": D + "/#website", "url": D + "/",
                "name": SITE["name"], "publisher": {"@id": D + "/#business"}}
     page("/", "Aluminium Pergolas, Glass & Facades in Dubai | Eco Pergola",
-         "Eco Pergola designs, fabricates and installs aluminium pergolas, louvered pergolas, glass rooms, doors, windows and curtain walls in Dubai and the UAE. Free site visit.",
+         "Eco Pergola designs and installs aluminium pergolas, louvered pergolas, glass rooms, doors, windows and curtain walls in Dubai and the UAE. Free site visit.",
          body, schemas=[website, faq_schema(GENERAL_FAQS)], priority="1.0", changefreq="weekly")
 
 
@@ -504,9 +504,9 @@ def build_services():
     <p class="lead">{len(SERVICES)} services, one team. Pick a category to see options, finishes and answers to common questions.</p>
   </div>
 </section>
-<section class="section pt0"><div class="wrap"><div class="svc-grid">{cards}</div></div></section>
+<section class="section pt0"><div class="wrap"><div class="sec-head"><h2 class="h2 reveal">All services</h2></div><div class="svc-grid">{cards}</div></div></section>
 {cta_band()}"""
-    page("/services/", "Our Services | Pergolas, Doors, Windows & Glass | Eco Pergola",
+    page("/services/", "Services: Pergolas, Doors, Windows & Glass | Eco Pergola",
          "Aluminium pergolas, louvered pergolas, glass rooms, bifold and sliding doors, windows, curtain walls, skylights, balustrades and shower glass in Dubai.",
          body, active="services", schemas=[crumbs_schema([("Home", "/"), ("Services", "/services/")])], priority="0.9")
 
@@ -540,7 +540,7 @@ def build_services():
       <a class="btn btn-block" href="#quote">Request site visit</a><a class="call-line" href="tel:{SITE['phone']}">{ICON['phone']} {SITE['phone_display']}</a></aside>
   </div>
 </section>
-<section class="section pt0"><div class="wrap"><div class="feat-grid">{feats}</div></div></section>
+<section class="section pt0"><div class="wrap"><div class="sec-head"><h2 class="h2 reveal">Key features</h2></div><div class="feat-grid">{feats}</div></div></section>
 <section class="section pt0"><div class="wrap"><div class="svc-gal">{gal}</div><p class="muted small center">Images are illustrative of styles and finishes.</p></div></section>
 <section class="section faq-sec">
   <div class="wrap faq-grid">
@@ -669,9 +669,9 @@ def build_guides(guides):
     <p class="lead">Plain answers about pergolas, glass and aluminium in the UAE, written by the people who build them.</p>
   </div>
 </section>
-<section class="section pt0"><div class="wrap"><div class="g-grid">{cards}</div></div></section>
+<section class="section pt0"><div class="wrap"><div class="sec-head"><h2 class="h2 reveal">Latest guides</h2></div><div class="g-grid">{cards}</div></div></section>
 {cta_band()}"""
-    page("/guides/", "Guides: Pergolas, Doors, Windows & Glass in the UAE | Eco Pergola",
+    page("/guides/", "Pergola, Door & Glass Guides for the UAE | Eco Pergola",
          "Buying guides and practical advice on pergolas, louvered roofs, bifold doors, windows, balustrades and facades in Dubai and the UAE.",
          body, active="guides", schemas=[crumbs_schema([("Home", "/"), ("Guides", "/guides/")])], priority="0.7", changefreq="weekly")
 
@@ -706,12 +706,13 @@ def build_guides(guides):
                "image": img(g["image"], 1200), "datePublished": g["date"].isoformat(), "dateModified": g["date"].isoformat(),
                "author": {"@type": "Organization", "name": SITE["name"], "url": D + "/"},
                "publisher": {"@id": D + "/#business"}, "mainEntityOfPage": f"{D}/guides/{g['slug']}/"}
-        page(f"/guides/{g['slug']}/", g["title"] + " | Eco Pergola", g["desc"], body, active="guides",
+        t = g.get("seo_title") or g["title"]
+        page(f"/guides/{g['slug']}/", t + " | Eco Pergola" if len(t) <= 45 else t, g["desc"], body, active="guides",
              schemas=[art, crumbs_schema(cr)], og_image=img(g["image"], 1200, 630), og_type="article", priority="0.6")
 
 
 def build_misc():
-    page("/privacy/", "Privacy Policy | Eco Pergola", "How Eco Pergola handles information you send through this website.", f"""
+    page("/privacy/", "Privacy Policy | Eco Pergola", "How Eco Pergola collects, uses and protects the information you send through this website, including quote requests and WhatsApp messages.", f"""
 <section class="page-hero"><div class="wrap narrow">{crumbs_html([('Home','/'),('Privacy','/privacy/')])}<h1 class="h1">Privacy policy</h1></div></section>
 <section class="section pt0"><div class="wrap narrow prose">
 <p>This website is operated by {e(SITE['legal_name'])}, {e(SITE['street'])}, Dubai, UAE.</p>
