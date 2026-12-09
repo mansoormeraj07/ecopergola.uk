@@ -13,7 +13,7 @@ Evening sun from the west is the real problem. Orient your pergola and screens t
 
 ## 2. Let hot air escape
 
-A solid flat roof traps heat underneath. Louvered roofs let warm air rise out between the blades.
+A solid flat roof traps heat underneath. Louvered roofs let warm air rise out between the blades. This is the idea behind a [bioclimatic pergola](https://ecopergola.ae/guides/bioclimatic-pergola-dubai), which is worth reading about if heat is your main concern.
 
 ## 3. Add zip screens
 

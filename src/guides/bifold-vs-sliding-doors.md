@@ -27,7 +27,7 @@ Sliders are simple to open for a quick step outside. Bifolds normally include a 
 
 ## Cost
 
-Per square metre the two are similar. Very large minimal sliders with motors are at the top of the range.
+Per square metre the two are similar. Very large minimal sliders with motors are at the top of the range. Our main Dubai site lists the full [aluminium door and window systems](https://ecopergola.ae/services/aluminium-doors-windows-dubai) we fabricate, if you want to compare profiles side by side.
 
 ## Quick rule of thumb
 
