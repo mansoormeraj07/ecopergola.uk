@@ -519,6 +519,9 @@ def build_services():
             related += [x for x in SERVICES if x is not s and x not in related][:3 - len(related)]
         rel = "".join(service_card(x, i) for i, x in enumerate(related))
         body_p = "".join(f'<p class="reveal">{e(p)}</p>' for p in s["body"])
+        if s.get("ae"):
+            u, before, anchor, after = s["ae"]
+            body_p += f'<p class="reveal">{e(before)}<a href="{e(u)}">{e(anchor)}</a>{e(after)}</p>'
         faqs = s["faqs"] + GENERAL_FAQS[:2]
         cr = [("Home", "/"), ("Services", "/services/"), (s["name"], f"/{s['slug']}/")]
         body = f"""

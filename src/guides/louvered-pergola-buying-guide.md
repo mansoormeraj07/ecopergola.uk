@@ -23,7 +23,7 @@ Ask where the water goes. On a good system the blades shed rain into perimeter g
 
 ## 4. Sensors
 
-A rain sensor closes the roof automatically. A wind sensor opens the blades in strong gusts to relieve load. In the UAE the wind sensor is arguably more useful than the rain one.
+A rain sensor closes the roof automatically. A wind sensor opens the blades in strong gusts to relieve load. In the UAE the wind sensor is arguably more useful than the rain one. You can compare sensor and motor packages on the [louvered pergolas](https://ecopergola.ae/services/louvered-pergola-dubai) page at ecopergola.ae.
 
 ## 5. Size and posts
 

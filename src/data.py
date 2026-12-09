@@ -84,6 +84,7 @@ def img(key, w=1200, h=None):
 SERVICES = [
     {
         "slug": "aluminium-pergolas",
+        "ae": ('https://ecopergola.ae/services/aluminium-pergola-dubai', 'Planning a pergola in Dubai? Our main site has more on ', 'aluminium pergola installation', ' across Dubai villas and rooftops.'),
         "name": "Aluminium Pergolas",
         "group": "Outdoor living",
         "title": "Aluminium Pergolas Dubai | Custom Made | Eco Pergola",
@@ -111,6 +112,7 @@ SERVICES = [
     },
     {
         "slug": "louvered-pergolas",
+        "ae": ('https://ecopergola.ae/services/motorized-pergola-dubai', 'For remote, app and sensor controlled roofs, see the ', 'motorised pergola', ' range on ecopergola.ae.'),
         "name": "Louvered Pergolas",
         "group": "Outdoor living",
         "title": "Louvered Pergola Dubai | Motorised Bioclimatic Roof",
@@ -138,6 +140,7 @@ SERVICES = [
     },
     {
         "slug": "glass-rooms",
+        "ae": ('https://ecopergola.ae/services/glass-roof-pergola-dubai', 'If you only need a covered roof rather than a full room, look at ', 'glass roof pergolas', ' as a lighter alternative.'),
         "name": "Glass Rooms",
         "group": "Outdoor living",
         "title": "Glass Rooms & Winter Gardens Dubai | Eco Pergola",
@@ -213,6 +216,7 @@ SERVICES = [
     },
     {
         "slug": "aluminium-windows",
+        "ae": ('https://ecopergola.ae/projects', 'Recent window and facade installations are listed in ', 'our Dubai project portfolio', '.'),
         "name": "Aluminium Windows",
         "group": "Doors and windows",
         "title": "Aluminium Windows Dubai | Casement, Sliding, Tilt & Turn",
@@ -238,6 +242,7 @@ SERVICES = [
     },
     {
         "slug": "curtain-walls",
+        "ae": ('https://ecopergola.ae/projects/facade-at-voyah-motors-showroom', 'One recent example is ', 'the showroom facade we built for Voyah Motors', ', installed by the same Al Quoz team.'),
         "name": "Curtain Walls & Facades",
         "group": "Facades",
         "title": "Curtain Wall Contractor Dubai | Glass Facades | Eco Pergola",
@@ -263,6 +268,7 @@ SERVICES = [
     },
     {
         "slug": "skylights",
+        "ae": ('https://ecopergola.ae/services/skylight-dubai', 'Sizes, glass types and opening options are covered in more detail on our ', 'skylight installation in Dubai', ' page.'),
         "name": "Skylights & Glass Roofs",
         "group": "Facades",
         "title": "Skylights & Glass Roofs Dubai | Walk-on and Domes",
@@ -313,6 +319,7 @@ SERVICES = [
     },
     {
         "slug": "glass-partitions",
+        "ae": ('https://ecopergola.ae/guides/office-glass-partitions-dubai', 'Fitting out an office? Read ', 'this guide to office glass partitions', ' before you approve a layout.'),
         "name": "Glass Partitions",
         "group": "Glass",
         "title": "Office Glass Partitions Dubai | Framed & Frameless",
@@ -337,6 +344,7 @@ SERVICES = [
     },
     {
         "slug": "shower-enclosures",
+        "ae": ('https://ecopergola.ae/guides/shower-enclosure-buying-guide-dubai', 'Before you choose, our ', 'shower enclosure buying guide', ' explains glass thickness, hardware and coatings.'),
         "name": "Shower Enclosures",
         "group": "Glass",
         "title": "Frameless Glass Shower Enclosures Dubai | Made to Measure",
@@ -361,6 +369,7 @@ SERVICES = [
     },
     {
         "slug": "cladding-louvers",
+        "ae": ('https://ecopergola.ae/services/cladding-dubai', 'Panel types and fixing systems are explained on the ', 'Eco Pergola cladding', ' page.'),
         "name": "Cladding & Louvers",
         "group": "Facades",
         "title": "Aluminium Cladding & Louvers Dubai | Perforated Panels",
@@ -385,6 +394,7 @@ SERVICES = [
     },
     {
         "slug": "glass-canopies",
+        "ae": ('https://ecopergola.ae/services/architectural-metal-works-dubai', 'Canopies are often combined with custom steel and aluminium details; see our ', 'architectural metal works', ' for examples.'),
         "name": "Glass Canopies",
         "group": "Outdoor living",
         "title": "Glass Canopies Dubai | Entrance & Door Canopies",
