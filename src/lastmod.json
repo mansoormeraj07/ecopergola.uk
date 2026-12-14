@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-07",
-  "hash": "968434bd06a40e2511dd7bc5343b3bc102518945"
+  "date": "2026-12-14",
+  "hash": "cc169b0566493e4cfcfcc21a76b198501c2f7201"
  },
  "/about/": {
   "date": "2026-12-07",
@@ -48,20 +48,24 @@
   "hash": "83a41bdb97c3d74910196bb2d7555e9ba9895f52"
  },
  "/guides/": {
-  "date": "2026-12-07",
-  "hash": "78eef36b44e4a58bdb3573cd7bf9ffeec8305115"
+  "date": "2026-12-14",
+  "hash": "f47e157ed2c11f98d28bfc50ff97cc6a44604911"
  },
  "/guides/aluminium-vs-wooden-pergola-uae/": {
-  "date": "2026-12-07",
-  "hash": "6a40473d0ffff3e69d458e5b0275dde7a60309ee"
+  "date": "2026-12-14",
+  "hash": "079524f30a9caccf78d63016aadc9487ba686177"
  },
  "/guides/bifold-vs-sliding-doors/": {
-  "date": "2026-12-07",
-  "hash": "123cc2b9520b2db3f9acf06a5db8d72ebb5b0937"
+  "date": "2026-12-14",
+  "hash": "59cca4e037a626f4a856455daf8ac1b439b882dd"
  },
  "/guides/louvered-pergola-buying-guide/": {
-  "date": "2026-12-07",
-  "hash": "9a8abeb148fb1e9e6dc66170752c91202a8875de"
+  "date": "2026-12-14",
+  "hash": "885fef18e2a05c27fae8efb55ce87ee9c0c511ed"
+ },
+ "/guides/pergola-noc-dubai-communities/": {
+  "date": "2026-12-14",
+  "hash": "14d3740890749431490c1a37e19968282b202ea5"
  },
  "/louvered-pergolas/": {
   "date": "2026-12-07",
