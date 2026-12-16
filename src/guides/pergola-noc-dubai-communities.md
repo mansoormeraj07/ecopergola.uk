@@ -21,7 +21,7 @@ Communities often limit the height of the structure, ask that it stays within a 
 
 ## How long does it take?
 
-Approval times vary. Plan for a couple of weeks and submit early, so fabrication can start as soon as the NOC arrives.
+Approval times vary. Plan for a couple of weeks and submit early, so fabrication can start as soon as the NOC arrives. Eco Pergola keeps a fuller [community approval checklist](https://ecopergola.ae/guides/pergola-approval-dubai-communities) covering Emaar, Nakheel and DAMAC requirements.
 
 ## How we help
 

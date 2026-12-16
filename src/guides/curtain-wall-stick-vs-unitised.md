@@ -28,4 +28,6 @@ Complete panels, already glazed, are assembled in the workshop and lifted into p
 - Geometry: highly irregular facades often suit stick.
 - Budget: stick is usually cheaper for smaller areas.
 
+For examples of both approaches on real buildings, see the [curtain wall work in Dubai](https://ecopergola.ae/services/curtain-walls-dubai) documented on ecopergola.ae.
+
 We design, fabricate and install both, with shop drawings and site testing. [See curtain walls](/curtain-walls/).

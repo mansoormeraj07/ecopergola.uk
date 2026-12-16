@@ -21,6 +21,8 @@ Barrier height depends on where it is used and local regulations. Balconies and 
 - Spigots and standoffs must be anchored with the right fixings for the slab.
 - Handrails or top rails add redundancy on taller runs.
 
+The handrail options we fit, from top rails to slim cap profiles, are shown on the [glass handrail](https://ecopergola.ae/services/glass-handrail-dubai) page of our main site.
+
 ## Pool fences
 
 Pool barriers should have gates that close and latch by themselves, and gaps small enough that a child cannot squeeze through.
