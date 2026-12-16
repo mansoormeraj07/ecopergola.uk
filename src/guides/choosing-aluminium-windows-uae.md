@@ -27,6 +27,6 @@ Powder coat in any RAL colour, with dual colour options so the inside matches yo
 
 ## Installation
 
-Even the best window leaks if it is badly installed. Ask how the frame will be sealed to the wall and how the sill is detailed.
+Even the best window leaks if it is badly installed. Ask how the frame will be sealed to the wall and how the sill is detailed. You can see finished installations in the [Eco Pergola project portfolio](https://ecopergola.ae/projects), from single villas to full residential buildings.
 
 [See our aluminium windows](/aluminium-windows/).

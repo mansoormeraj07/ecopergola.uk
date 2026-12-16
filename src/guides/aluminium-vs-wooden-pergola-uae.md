@@ -24,7 +24,7 @@ Wood effect powder coatings have come a long way. From a few metres away a woodg
 
 ## Cost
 
-A timber pergola is usually cheaper on day one. Factor in maintenance and replacement and aluminium is normally the better value over the life of the villa, especially if you plan to add lighting, screens or a motorised roof later.
+A timber pergola is usually cheaper on day one. Factor in maintenance and replacement and aluminium is normally the better value over the life of the villa, especially if you plan to add lighting, screens or a motorised roof later. For current price ranges by size and roof type, see this [pergola cost breakdown for Dubai](https://ecopergola.ae/guides/pergola-cost-dubai).
 
 ## Our advice
 
